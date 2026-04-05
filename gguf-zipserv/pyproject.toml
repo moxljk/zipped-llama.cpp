@@ -1,0 +1,11 @@
+[project]
+name = "gguf-zipserv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gguf>=0.18.0",
+    "torch>=2.10.0",
+    "triton>=3.6.0",
+]

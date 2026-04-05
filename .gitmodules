@@ -1,0 +1,7 @@
+[submodule "llama.cpp"]
+	path = llama.cpp
+	url = https://github.com/moxljk/llama.cpp.git
+
+[submodule "zipserv"]
+	path = zipserv
+	url = https://github.com/HPMLL/ZipServ_ASPLOS26.git
