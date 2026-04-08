@@ -1,5 +1,11 @@
 # llama.cpp + zipserv
 
+## Usage
+```bash
+git clone https://github.com/moxljk/zipped-llama.cpp.git --recursive
+```
+
+## Overview
 这个工作区包含 4 个主要目录：
 
 - `llama.cpp/`
@@ -10,7 +16,7 @@
 - `gguf-zipserv/`
   - 把普通 GGUF 转成 zipserv GGUF 的小工具。
 - `gguf/`
-  - 放原始 GGUF 和转换后的 zipserv GGUF。
+  - 放原始 GGUF文件 和转换后的 zipserv GGUF文件。
 
 ## 当前支持范围
 
