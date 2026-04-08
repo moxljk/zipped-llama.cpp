@@ -98,10 +98,11 @@ CMake 会直接报错。
 
 ```bash
 LD_LIBRARY_PATH=./zipserv/build:./build/bin \
-./build/bin/llama-simple \
+./build/bin/llama-completion \
   -m ./gguf/Qwen3-0.6B-BF16-zipserv.gguf \
-  -p hi \
-  -n 16
+  -p "今天是一个" \
+  -n 256 \
+  -no-cnv
 ```
 
 `llama-cli`：
